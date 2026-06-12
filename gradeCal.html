@@ -12,24 +12,25 @@
     <input id="sc" placeholder="science"><br>
     <input id="esp" placeholder="esp"><br>
     <input id="tle" placeholder="tle"><br>
-    <button onclick="addav()">compute</button><br>
+    <button onclick="computeAverage()">compute</button><br>
     <input id="output" placeholder="average">
     <h1 id="try"></h1>
 
     <script>
-        function addav(){
-            try{
-         let en = Number(document.getElementById("en").value)
-         let math = Number(document.getElementById("math").value)
-         let sc = Number( document.getElementById("sc").value)
-         let esp = Number(document.getElementById("esp").value)
-         let tle = Number(document.getElementById("tle").value)
-         let total = en + math + sc + esp + tle 
-         let result = total / 5 
+        function computeAverage() {
+            try {
+         let en = Number(document.getElementById("en").value);
+         let math = Number(document.getElementById("math").value);
+         let sc = Number( document.getElementById("sc").value);
+         let esp = Number(document.getElementById("esp").value);
+         let tle = Number(document.getElementById("tle").value);
+         let total = en + math + sc + esp + tle ;
+         let result = total / 5 ;
 
-         document.getElementById("output").value = result
-            }catch(err){
-                document.getElementById("try").innerHTML = err.name +err.message
+         document.getElementById("output").value = result;
+
+            }catch(err) {
+                document.getElementById("try").innerHTML = err.name +err.message;
             }
         }
      
